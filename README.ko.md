@@ -42,23 +42,24 @@ smiling-hyena는 npm과 PyPI를 대상으로 악성 패키지 탐지 파이프�
 
 | 패키지 | 분류 | OSV ID | 발견 |
 |---|---|---|---|
-| npm/jexkcode | malicious | [MAL-2026-16220](https://osv.dev/vulnerability/MAL-2026-16220) | 단독 발견 |
+| npm/jexkcode | malicious | [MAL-2026-16220](https://osv.dev/vulnerability/MAL-2026-16220) | 단독 발견 · 최초 제보 |
 | npm/radio-player-theme | pentest | [MAL-2026-16347](https://osv.dev/vulnerability/MAL-2026-16347) | 공동 발견 |
 | PyPI/my-private-pkg | malicious | [MAL-2026-17180](https://osv.dev/vulnerability/MAL-2026-17180) | 공동 발견 |
 | npm/cat-sis2go-utils | malicious | [MAL-2026-16071](https://osv.dev/vulnerability/MAL-2026-16071) | 공동 발견 |
-| npm/godsplan | malicious | [MAL-2026-17315](https://osv.dev/vulnerability/MAL-2026-17315) | 단독 발견 |
+| npm/godsplan | malicious | [MAL-2026-17315](https://osv.dev/vulnerability/MAL-2026-17315) | 공동 발견 · 최초 제보 |
 | npm/@zeronexcode/baileys | malicious | [MAL-2026-17326](https://osv.dev/vulnerability/MAL-2026-17326) | 공동 발견 |
 | PyPI/friendly-greeting-tools | malicious | [MAL-2026-17416](https://osv.dev/vulnerability/MAL-2026-17416) | 공동 발견 |
 | PyPI/beautifytext | malicious | [MAL-2026-17417](https://osv.dev/vulnerability/MAL-2026-17417) | 공동 발견 |
 | PyPI/donutpromotion | malicious | [MAL-2026-17196](https://osv.dev/vulnerability/MAL-2026-17196) | 공동 발견 |
-| PyPI/friendly-tools | malicious | [MAL-2026-17419](https://osv.dev/vulnerability/MAL-2026-17419) | 공동 발견 |
-| PyPI/zencleaner | malicious | [MAL-2026-17629](https://osv.dev/vulnerability/MAL-2026-17629) | 단독 발견 |
-| npm/virgil-cli | malicious | [MAL-2026-17630](https://osv.dev/vulnerability/MAL-2026-17630) | 단독 발견 |
+| PyPI/friendly-tools | malicious | [MAL-2026-17419](https://osv.dev/vulnerability/MAL-2026-17419) | 공동 발견 · 최초 제보 |
+| PyPI/zencleaner | malicious | [MAL-2026-17629](https://osv.dev/vulnerability/MAL-2026-17629) | 공동 발견 · 최초 제보 |
+| npm/virgil-cli | malicious | [MAL-2026-17630](https://osv.dev/vulnerability/MAL-2026-17630) | 공동 발견 · 최초 제보 |
 | npm/css-reading-display-polyfill | malicious | [MAL-2026-17656](https://osv.dev/vulnerability/MAL-2026-17656) | 공동 발견 |
-| PyPI/py2ops | malicious | [MAL-2026-17807](https://osv.dev/vulnerability/MAL-2026-17807) | 단독 발견 |
-| PyPI/ig-gox | malicious | [MAL-2026-17712](https://osv.dev/vulnerability/MAL-2026-17712) | 공동 발견 |
+| PyPI/py2ops | malicious | [MAL-2026-17807](https://osv.dev/vulnerability/MAL-2026-17807) | 공동 발견 · 최초 제보 |
+| PyPI/ig-gox | malicious | [MAL-2026-17712](https://osv.dev/vulnerability/MAL-2026-17712) | 공동 발견 · 최초 제보 |
+| PyPI/pyyi | malicious | [MAL-2026-17866](https://osv.dev/vulnerability/MAL-2026-17866) | 공동 발견 |
 
-> 같은 OSV 기록에 다른 연구자가 기여자로 올라 있으면 그 기록에 함께 표시됩니다. 사례 보고서에는 코드가 무엇을 하는지, 어디에서 언제 실행되는지, 확인한 버전, 발견한 지표를 적습니다. 시험이나 개념 증명으로 보이는 패키지는 나머지와 구분해 둡니다. 보고서는 CC BY 4.0 라이선스이며, 정정은 이슈로 알려 주세요(아래 "잘못된 보고서를 발견하셨나요?" 참고).
+> 같은 OSV 기록에 다른 연구자가 기여자로 올라 있으면 그 기록에 함께 표시됩니다. "최초 제보"는 우리 제보로 OSV 기록이 처음 만들어졌고 다른 기여자는 그 뒤에 추가됐다는 뜻입니다. 사례 보고서에는 코드가 무엇을 하는지, 어디에서 언제 실행되는지, 확인한 버전, 발견한 지표를 적습니다. 시험이나 개념 증명으로 보이는 패키지는 나머지와 구분해 둡니다. 보고서는 CC BY 4.0 라이선스이며, 정정은 이슈로 알려 주세요(아래 "잘못된 보고서를 발견하셨나요?" 참고).
 
 ## 보고서가 만들어지는 방식
 

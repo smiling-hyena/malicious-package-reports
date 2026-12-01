@@ -42,23 +42,24 @@ The following OSV records document some of the packages we identified and contri
 
 | Package | Class | OSV ID | Credit |
 |---|---|---|---|
-| npm/jexkcode | malicious | [MAL-2026-16220](https://osv.dev/vulnerability/MAL-2026-16220) | sole finder |
+| npm/jexkcode | malicious | [MAL-2026-16220](https://osv.dev/vulnerability/MAL-2026-16220) | sole finder, first report |
 | npm/radio-player-theme | pentest | [MAL-2026-16347](https://osv.dev/vulnerability/MAL-2026-16347) | co-finder |
 | PyPI/my-private-pkg | malicious | [MAL-2026-17180](https://osv.dev/vulnerability/MAL-2026-17180) | co-finder |
 | npm/cat-sis2go-utils | malicious | [MAL-2026-16071](https://osv.dev/vulnerability/MAL-2026-16071) | co-finder |
-| npm/godsplan | malicious | [MAL-2026-17315](https://osv.dev/vulnerability/MAL-2026-17315) | sole finder |
+| npm/godsplan | malicious | [MAL-2026-17315](https://osv.dev/vulnerability/MAL-2026-17315) | co-finder, first report |
 | npm/@zeronexcode/baileys | malicious | [MAL-2026-17326](https://osv.dev/vulnerability/MAL-2026-17326) | co-finder |
 | PyPI/friendly-greeting-tools | malicious | [MAL-2026-17416](https://osv.dev/vulnerability/MAL-2026-17416) | co-finder |
 | PyPI/beautifytext | malicious | [MAL-2026-17417](https://osv.dev/vulnerability/MAL-2026-17417) | co-finder |
 | PyPI/donutpromotion | malicious | [MAL-2026-17196](https://osv.dev/vulnerability/MAL-2026-17196) | co-finder |
-| PyPI/friendly-tools | malicious | [MAL-2026-17419](https://osv.dev/vulnerability/MAL-2026-17419) | co-finder |
-| PyPI/zencleaner | malicious | [MAL-2026-17629](https://osv.dev/vulnerability/MAL-2026-17629) | sole finder |
-| npm/virgil-cli | malicious | [MAL-2026-17630](https://osv.dev/vulnerability/MAL-2026-17630) | sole finder |
+| PyPI/friendly-tools | malicious | [MAL-2026-17419](https://osv.dev/vulnerability/MAL-2026-17419) | co-finder, first report |
+| PyPI/zencleaner | malicious | [MAL-2026-17629](https://osv.dev/vulnerability/MAL-2026-17629) | co-finder, first report |
+| npm/virgil-cli | malicious | [MAL-2026-17630](https://osv.dev/vulnerability/MAL-2026-17630) | co-finder, first report |
 | npm/css-reading-display-polyfill | malicious | [MAL-2026-17656](https://osv.dev/vulnerability/MAL-2026-17656) | co-finder |
-| PyPI/py2ops | malicious | [MAL-2026-17807](https://osv.dev/vulnerability/MAL-2026-17807) | sole finder |
-| PyPI/ig-gox | malicious | [MAL-2026-17712](https://osv.dev/vulnerability/MAL-2026-17712) | co-finder |
+| PyPI/py2ops | malicious | [MAL-2026-17807](https://osv.dev/vulnerability/MAL-2026-17807) | co-finder, first report |
+| PyPI/ig-gox | malicious | [MAL-2026-17712](https://osv.dev/vulnerability/MAL-2026-17712) | co-finder, first report |
+| PyPI/pyyi | malicious | [MAL-2026-17866](https://osv.dev/vulnerability/MAL-2026-17866) | co-finder |
 
->*Where other researchers are credited on the same OSV record, the record lists them. Our case reports describe what the code does, where and when it runs, which versions we checked, and the indicators we found. Packages that look like tests or proofs of concept are kept apart from the rest. Reports are licensed CC BY 4.0, and corrections go through an issue (see "Wrong report?" below).*
+>*Where other researchers are credited on the same OSV record, the record lists them. "First report" means our submission created the OSV record; other credited researchers were added to it later. Our case reports describe what the code does, where and when it runs, which versions we checked, and the indicators we found. Packages that look like tests or proofs of concept are kept apart from the rest. Reports are licensed CC BY 4.0, and corrections go through an issue (see "Wrong report?" below).*
 
 ## How Reports Are Produced
 
