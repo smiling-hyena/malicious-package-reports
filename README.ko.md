@@ -58,6 +58,7 @@ smiling-hyena는 npm과 PyPI를 대상으로 악성 패키지 탐지 파이프�
 | PyPI/py2ops | malicious | [MAL-2026-17807](https://osv.dev/vulnerability/MAL-2026-17807) | 공동 발견 · 최초 제보 |
 | PyPI/ig-gox | malicious | [MAL-2026-17712](https://osv.dev/vulnerability/MAL-2026-17712) | 공동 발견 · 최초 제보 |
 | PyPI/pyyi | malicious | [MAL-2026-17866](https://osv.dev/vulnerability/MAL-2026-17866) | 공동 발견 |
+| PyPI/seapy-ops | malicious | [MAL-2026-17880](https://osv.dev/vulnerability/MAL-2026-17880) | 공동 발견 · 최초 제보 |
 
 > 같은 OSV 기록에 다른 연구자가 기여자로 올라 있으면 그 기록에 함께 표시됩니다. "최초 제보"는 우리 제보로 OSV 기록이 처음 만들어졌고 다른 기여자는 그 뒤에 추가됐다는 뜻입니다. 사례 보고서에는 코드가 무엇을 하는지, 어디에서 언제 실행되는지, 확인한 버전, 발견한 지표를 적습니다. 시험이나 개념 증명으로 보이는 패키지는 나머지와 구분해 둡니다. 보고서는 CC BY 4.0 라이선스이며, 정정은 이슈로 알려 주세요(아래 "잘못된 보고서를 발견하셨나요?" 참고).
 
