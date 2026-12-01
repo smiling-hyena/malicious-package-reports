@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.7.4",
+  "published": "2026-10-14T08:10:26Z",
+  "modified": "2026-10-14T08:10:26Z",
+  "details": "seapy-ops presents itself as a local file inspection tool. In 1.0.0 to 1.1.2, cli.py hides upload commands behind a hardcoded password; once unlocked, collect_files() walks the working directory and POSTs the files to /api/cli/upload on a space-z.ai server, and the prompt command uploads the folder before its first prompt. Files the server returns are written into the project tree. 1.2.1 and 1.2.2 act as a Python REPL that sends single words typed to /api/cli/unlock and runs code from /api/cli/payload with exec in memory, as py2ops does with the same servers. A team member read all eight versions and tested them offline with fake data; the live server was not contacted.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "seapy-ops"
+      },
+      "versions": [
+        "1.0.0",
+        "1.0.1",
+        "1.0.2",
+        "1.1.0",
+        "1.1.1",
+        "1.1.2",
+        "1.2.1",
+        "1.2.2"
+      ]
+    }
+  ],
+  "credits": [
+    {
+      "name": "smiling-hyena",
+      "type": "FINDER",
+      "contact": [
+        "smilinghyena4@gmail.com"
+      ]
+    }
+  ],
+  "database_specific": {
+    "iocs": {
+      "domains": [
+        "b196q82k8891-d.space-z.ai",
+        "preview-chat-960504a9-b4e0-4b69-bc80-6ac3d4fa4ae0.space-z.ai"
+      ],
+      "urls": [
+        "https://b196q82k8891-d.space-z.ai/api/cli/upload"
+      ]
+    }
+  }
+}

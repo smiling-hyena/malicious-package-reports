@@ -58,6 +58,7 @@ The following OSV records document some of the packages we identified and contri
 | PyPI/py2ops | malicious | [MAL-2026-17807](https://osv.dev/vulnerability/MAL-2026-17807) | co-finder, first report |
 | PyPI/ig-gox | malicious | [MAL-2026-17712](https://osv.dev/vulnerability/MAL-2026-17712) | co-finder, first report |
 | PyPI/pyyi | malicious | [MAL-2026-17866](https://osv.dev/vulnerability/MAL-2026-17866) | co-finder |
+| PyPI/seapy-ops | malicious | [MAL-2026-17880](https://osv.dev/vulnerability/MAL-2026-17880) | co-finder, first report |
 
 >*Where other researchers are credited on the same OSV record, the record lists them. "First report" means our submission created the OSV record; other credited researchers were added to it later. Our case reports describe what the code does, where and when it runs, which versions we checked, and the indicators we found. Packages that look like tests or proofs of concept are kept apart from the rest. Reports are licensed CC BY 4.0, and corrections go through an issue (see "Wrong report?" below).*
 
